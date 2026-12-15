@@ -1,8 +1,26 @@
-[{
-      "relation": ["delegate_permission/common.handle_all_urls"],
-      "target": {
-        "namespace": "android_app",
-        "package_name": "io.github.jc_juunior.twa",
-        "sha256_cert_fingerprints": ["E9:92:FA:31:CB:41:BD:CD:5A:BD:A6:C2:81:36:95:18:49:14:AF:62:3E:0C:7D:ED:35:AB:65:ED:BF:8F:8A:95"]
-      }
-    }]
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.jkfinancas.app",
+      "sha256_cert_fingerprints": [
+        "9C:AD:B7:3C:AF:5A:48:0D:A8:71:9F:1A:71:67:B5:53:61:E8:F9:F3:EA:69:FA:22:CE:85:BD:89:B1:4A:D3:C0"
+      ]
+    }
+  },
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "io.github.jc_juunior.twa",
+      "sha256_cert_fingerprints": [
+        "E9:92:FA:31:CB:41:BD:CD:5A:BD:A6:C2:81:36:95:18:49:14:AF:62:3E:0C:7D:ED:35:AB:65:ED:BF:8F:8A:95"
+      ]
+    }
+  }
+]
